@@ -1,0 +1,27 @@
+import random
+player_score = 0
+computer_score = 0
+rounds = int(input("Enter number of rounds: "))
+for i in range(rounds):
+ input("Press Enter to roll the dice...")
+ player = random.randint(1, 6)
+ computer = random.randint(1, 6)
+ print(f"You rolled: {player}")
+ print(f"Computer rolled: {computer}")
+ if player > computer:
+   print(" You win this round!")
+   player_score += 1
+ elif computer > player:
+  print(" Computer wins this round!")
+  computer_score += 1
+ else:
+  print(" It's a draw!")
+print("=== Final Result ===")
+print(f"Your Score: {player_score}")
+print(f"Computer Score: {computer_score}")
+if player_score > computer_score:
+ print(" You are the Winner!")
+elif computer_score > player_score:
+ print("Computer Wins!")
+else:
+ print(" Match Draw!")
